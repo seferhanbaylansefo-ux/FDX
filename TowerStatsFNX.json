@@ -2231,7 +2231,7 @@
             {
                 "Price": 0,
                 "Range": 18,
-                "Damage": 20,
+                "Damage": 40,
                 "Cooldown": 0.5,
                 "Ammo": 30,
                 "ReloadTime": 1.5
@@ -2239,7 +2239,7 @@
             {
                 "Price": 1400,
                 "Range": 20,
-                "Damage": 25,
+                "Damage": 60,
                 "Cooldown": 0.4,
                 "Ammo": 30,
                 "ReloadTime": 1.5
@@ -2247,7 +2247,7 @@
             {
                 "Price": 2000,
                 "Range": 22,
-                "Damage": 30,
+                "Damage": 70,
                 "Cooldown": 0.3,
                 "Ammo": 30,
                 "ReloadTime": 1.5
@@ -2255,8 +2255,8 @@
             {
                 "Price": 2500,
                 "Range": 25,
-                "Damage": 40,
-                "Cooldown": 0.3,
+                "Damage": 80,
+                "Cooldown": 0.25,
                 "Ammo": 30,
                 "ReloadTime": 1.5
             }
@@ -2277,7 +2277,7 @@
             {
                 "Price": 0,
                 "Range": 18,
-                "Damage": 35,
+                "Damage": 55,
                 "Cooldown": 0.25,
                 "Ammo": 50,
                 "ReloadTime": 1.5
@@ -2285,7 +2285,7 @@
             {
                 "Price": 15000,
                 "Range": 20,
-                "Damage":45,
+                "Damage":105,
                 "Cooldown": 0.125,
                 "Ammo": 50,
                 "ReloadTime": 1.5
@@ -2293,7 +2293,7 @@
             {
                 "Price": 20000,
                 "Range": 23,
-                "Damage": 55,
+                "Damage": 155,
                 "Cooldown": 0.1,
                 "Ammo": 60,
                 "ReloadTime": 1.5
@@ -2301,7 +2301,7 @@
             {
                 "Price": 25000,
                 "Range": 26,
-                "Damage": 70,
+                "Damage": 200,
                 "Cooldown": 0.05,
                 "Ammo": 60,
                 "ReloadTime": 1.5
@@ -2323,7 +2323,7 @@
             {
                 "Price": 0,
                 "Range": 16,
-                "Damage": 20,
+                "Damage": 30,
                 "Cooldown": 0.25,
                 "Ammo": 50,
                 "ReloadTime": 1.5
@@ -2331,7 +2331,7 @@
             {
                 "Price": 3500,
                 "Range": 18,
-                "Damage": 20,
+                "Damage": 40,
                 "Cooldown": 0.125,
                 "Ammo": 50,
                 "ReloadTime": 1.5
@@ -2339,7 +2339,7 @@
             {
                 "Price": 5000,
                 "Range": 20,
-                "Damage": 25,
+                "Damage": 55,
                 "Cooldown": 0.1,
                 "Ammo": 60,
                 "ReloadTime": 1.5
@@ -2347,7 +2347,7 @@
             {
                 "Price": 7500,
                 "Range": 23,
-                "Damage": 25,
+                "Damage": 75,
                 "Cooldown": 0.05,
                 "Ammo": 60,
                 "ReloadTime": 1.5
@@ -2543,25 +2543,25 @@
             {
                 "Price": 0,
                 "Range": 25,
-                "Damage": 40,
+                "Damage": 150,
                 "Cooldown": 0.05
             },
             {
                 "Price": 15000,
                 "Range": 28,
-                "Damage": 50,
+                "Damage": 180,
                 "Cooldown": 0.05
             },
             {
                 "Price": 20000,
                 "Range": 32,
-                "Damage": 60,
+                "Damage": 200,
                 "Cooldown": 0.05
             },
             {
                 "Price": 25000,
                 "Range": 35,
-                "Damage": 80,
+                "Damage": 250,
                 "Cooldown": 0.05
             }
         ]
@@ -2582,25 +2582,25 @@
             {
                 "Price": 0,
                 "Range": 40,
-                "Damage": 200,
+                "Damage": 400,
                 "Cooldown": 4
             },
             {
                 "Price": 2000,
                 "Range": 40,
-                "Damage": 300,
+                "Damage": 500,
                 "Cooldown": 3.5
             },
             {
                 "Price": 2500,
                 "Range": 40,
-                "Damage": 400,
+                "Damage": 600,
                 "Cooldown": 3
             },
             {
                 "Price": 3000,
                 "Range": 40,
-                "Damage": 500,
+                "Damage": 800,
                 "Cooldown": 3
             }
         ]
