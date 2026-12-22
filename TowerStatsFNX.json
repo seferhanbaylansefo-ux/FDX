@@ -750,49 +750,6 @@
             }
         ]
     },
-        "Skibidi Freddy": {
-        "Type": "Support",
-        "Image": "rbxassetid://123594257714982",
-        "Rarity": "Nightmare",
-        "PlacePrice": 67,
-        "NoEnemyAttack": true,
-        "Max": 67,
-        "hitboxOffset": {
-            "X": 0,
-            "Y": 0,
-            "Z": 0
-        },
-        "Upgrades": [
-            {
-                "Price": 0,
-                "Range": 15,
-                "Damage": 0,
-                "Cooldown": 1,
-                "DamageBoost": 1.6
-            },
-            {
-                "Price": 676,7,
-                "Range": 15,
-                "Damage": 0,
-                "Cooldown": 1,
-                "DamageBoost": 1.8
-            },
-            {
-                "Price": 6767,
-                "Range": 15,
-                "Damage": 0,
-                "Cooldown": 1,
-                "DamageBoost": 2
-            },
-            {
-                "Price": 67676,7,
-                "Range": 15,
-                "Damage": 0,
-                "Cooldown": 1,
-                "DamageBoost": 2.67
-            }
-        ]
-    },
     "Endo 02": {
         "Type": "Single",
         "Image": "rbxassetid://17690383931",
