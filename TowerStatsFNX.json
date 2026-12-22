@@ -2849,31 +2849,31 @@
                 "Price": 10000,
                 "Range": 28,
                 "Damage": 2600,
-                "Cooldown": 2.4
+                "Cooldown": 2
             },
             {
                 "Price": 15000,
                 "Range": 31,
                 "Damage": 3200,
-                "Cooldown": 2.3
+                "Cooldown": 1.75
             },
             {
                 "Price": 20000,
                 "Range": 34,
                 "Damage": 3800,
-                "Cooldown": 2.2
+                "Cooldown": 1.5
             },
             {
                 "Price": 25000,
                 "Range": 37,
                 "Damage": 4400,
-                "Cooldown": 2.1
+                "Cooldown": 1.4
             },
             {
                 "Price": 30000,
                 "Range": 45,
                 "Damage": 5750,
-                "Cooldown": 2
+                "Cooldown": 1.15
             }
         ]
     },
